@@ -272,7 +272,7 @@ LEARNING_RATE: 0.01
 
 This project uses MLflow for experiment tracking. View experiments at:
 ```
-https://dagshub.com/nag910b/deep_learning_project.mlflow
+https://github.com/Udaybabu3/kidney-tumor-classification
 ```
 
 ## 🤝 Contributing
@@ -285,9 +285,9 @@ This project is open source and available under the MIT License.
 
 ## 👨‍💻 Author
 
-**nag910b**
-- Email: sainag910@gmail.com
-- GitHub: [@nag910b](https://github.com/nag910b)
+Peeka Uday Babu
+Email: pu22ecb0b41@student.nitw.ac.in
+GitHub: Udaybabu3
 
 ## 🙏 Acknowledgments
 
