@@ -268,12 +268,7 @@ LEARNING_RATE: 0.01
 - Model artifact locations
 - Training configurations
 
-## 📈 Experiment Tracking
 
-This project uses MLflow for experiment tracking. View experiments at:
-```
-https://github.com/Udaybabu3/kidney-tumor-classification
-```
 
 ## 🤝 Contributing
 
