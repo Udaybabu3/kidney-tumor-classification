@@ -180,7 +180,7 @@ stateDiagram-v2
 1. Clone the repository:
 ```bash
 git clone https://github.com/Udaybabu3/kidney-tumor-classification.git
-cd deep_learning_project
+cd kidney-tumor-classification
 ```
 
 2. Create virtual environment:
@@ -286,7 +286,9 @@ This project is open source and available under the MIT License.
 ## 👨‍💻 Author
 
 **Peeka Uday Babu**
+
 Email: pu22ecb0b41@student.nitw.ac.in
+
 GitHub: Udaybabu3
 
 ## 🙏 Acknowledgments
